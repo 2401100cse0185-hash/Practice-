@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/2401100cse0185-hash/Practice-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/2401100cse0185-hash/Practice-/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/2401100cse0185-hash/Practice-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/2401100cse0185-hash/Practice-/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/2401100cse0185-hash/Practice-/tree/master/0242-valid-anagram) |
 ## Sorting
@@ -47,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/2401100cse0185-hash/Practice-/tree/master/0011-container-with-most-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/2401100cse0185-hash/Practice-/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->

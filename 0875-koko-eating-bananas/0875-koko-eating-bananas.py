@@ -12,5 +12,5 @@ class Solution:
                 right=mid
             else:
                 left=mid+1
-        return left
+        return right
               

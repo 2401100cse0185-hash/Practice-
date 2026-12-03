@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/2401100cse0185-hash/Practice-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/2401100cse0185-hash/Practice-/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/2401100cse0185-hash/Practice-/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/2401100cse0185-hash/Practice-/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/2401100cse0185-hash/Practice-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/2401100cse0185-hash/Practice-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2401100cse0185-hash/Practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/2401100cse0185-hash/Practice-/tree/master/0202-happy-number) |
 | [0876-middle-of-the-linked-list](https://github.com/2401100cse0185-hash/Practice-/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
@@ -90,4 +92,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/2401100cse0185-hash/Practice-/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/2401100cse0185-hash/Practice-/tree/master/0202-happy-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/2401100cse0185-hash/Practice-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->

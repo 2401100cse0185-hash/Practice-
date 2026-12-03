@@ -1,7 +1,7 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         stack=[]
-        pairs={'}':'{',']':'[',')':'('}
+        pairs={'}':'{',')':'(',']':'['}
         for i in s:
             if i in "{[(":
                 stack.append(i)

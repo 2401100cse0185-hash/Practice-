@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2401100cse0185-hash/Practice-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/2401100cse0185-hash/Practice-/tree/master/0242-valid-anagram) |
+| [0435-non-overlapping-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0435-non-overlapping-intervals) |
 ## Array
 |  |
 | ------- |
@@ -36,12 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/2401100cse0185-hash/Practice-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2401100cse0185-hash/Practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2401100cse0185-hash/Practice-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0435-non-overlapping-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0435-non-overlapping-intervals) |
 | [0875-koko-eating-bananas](https://github.com/2401100cse0185-hash/Practice-/tree/master/0875-koko-eating-bananas) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/2401100cse0185-hash/Practice-/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/2401100cse0185-hash/Practice-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0435-non-overlapping-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0435-non-overlapping-intervals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -71,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/2401100cse0185-hash/Practice-/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0435-non-overlapping-intervals) |
 ## Sliding Window
 |  |
 | ------- |

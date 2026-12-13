@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/2401100cse0185-hash/Practice-/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2401100cse0185-hash/Practice-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/2401100cse0185-hash/Practice-/tree/master/0435-non-overlapping-intervals) |
+| [0695-max-area-of-island](https://github.com/2401100cse0185-hash/Practice-/tree/master/0695-max-area-of-island) |
 | [0875-koko-eating-bananas](https://github.com/2401100cse0185-hash/Practice-/tree/master/0875-koko-eating-bananas) |
 ## Dynamic Programming
 |  |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/2401100cse0185-hash/Practice-/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/2401100cse0185-hash/Practice-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/2401100cse0185-hash/Practice-/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/2401100cse0185-hash/Practice-/tree/master/0695-max-area-of-island) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/2401100cse0185-hash/Practice-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/2401100cse0185-hash/Practice-/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/2401100cse0185-hash/Practice-/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/2401100cse0185-hash/Practice-/tree/master/0695-max-area-of-island) |
 ## Binary Tree
 |  |
 | ------- |
@@ -197,8 +200,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/2401100cse0185-hash/Practice-/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/2401100cse0185-hash/Practice-/tree/master/0695-max-area-of-island) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/2401100cse0185-hash/Practice-/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/2401100cse0185-hash/Practice-/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->

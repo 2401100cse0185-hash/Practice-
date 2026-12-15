@@ -1,11 +1,16 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
         n=len(nums)
-        dp=[0]*(n+1)
-        dp[0]=0
-        dp[1]=nums[0]
-        for i in range(2,len(nums)+1):
-            steal=nums[i-1]+dp[i-2]
-            skip=dp[i-1]
+        dp=[-1]*(n+1)
+        def solve(i):
+            if i>=n:
+                return 0
+            if dp[i]!=-1:
+                return dp[i]
+            steal=nums[i]+solve(i+2)
+            skip=solve(i+1)
             dp[i]=max(skip,steal)
-        return dp[n]
+            return dp[i]
+        return solve(0)
+
+        
